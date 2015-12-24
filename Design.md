@@ -1,3 +1,5 @@
+# Component Registry front end design
+
 ## React component structure
 
 See below for a component diagram.
@@ -41,6 +43,6 @@ See below for a component diagram.
                 - DataGrid
                 - DataGridFilter
                 - SpaceSelector
-
+### Component diagram
 ![](ComponentRegistryReactComponents.png)
 
