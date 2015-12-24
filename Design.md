@@ -45,4 +45,4 @@ See below for a component diagram.
                 - SpaceSelector
 ### Component diagram
 ![](ComponentRegistryReactComponents.png)
-
+[Original draw.io source](ComponentRegistryReactComponents.xml)
