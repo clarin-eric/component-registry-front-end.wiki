@@ -43,6 +43,8 @@ See below for a component diagram.
                 - DataGrid
                 - DataGridFilter
                 - SpaceSelector
+
 ### Component diagram
+
 ![](ComponentRegistryReactComponents.png)
 [Original draw.io source](ComponentRegistryReactComponents.xml)
