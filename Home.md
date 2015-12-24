@@ -1,1 +1,1 @@
-*[Design](Design.md)
+*[Design](Design)
