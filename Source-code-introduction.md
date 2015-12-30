@@ -8,7 +8,7 @@ The application's **primary entry point** is `app.jsx` (as specified in the webp
 
 The **router** definition (using [React Router](https://github.com/rackt/react-router)) provides a hierarchy that has the `Main` component at the root, which has the page header, login controls and a container for errors and other messages, and two 'child' routes `Browser` and `Editor`. The `components directory has two subdirectories with dedicated React components for these two application modes in addition to a number of general/shared components including a set of components that provide the parts of the data grid used in both the browser and the editor. See [Architecture](Architecture) for an overview of the complete component hierarchy.
 
-A few components (Main, Browser, Editor and ComponentDetailsPanel) receive state directly from one or more **stores** (see [Stores](Stores)) by means of the Fluxxor StoreWatchMixin (in line with the Flux paradigm). The stores are defined in the `stores` directory and listen to events dispatched by the actions defined in the scripts in the `actions` directory.
+A few components (Main, Browser, Editor and ComponentDetailsPanel) receive state directly from one or more **stores** (see [Stores](Stores)) by means of the Fluxxor [StoreWatchMixin](http://fluxxor.com/documentation/store-watch-mixin.html). The stores are defined in the `stores` directory and listen to events dispatched by the actions defined in the scripts in the `actions` directory.
 
 All other React components, except for a few 'standalone' helper components, have a state that is fully determined by the properties passed down from their parent components, ultimately derived from the state as represented in the stores.
 
