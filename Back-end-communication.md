@@ -1,4 +1,4 @@
-Communication with the back end REST service happens (only!) through functions in the `ComponentRegistryClient` object, which as a rule only get called from action functions that dispatch events listened to by the stores.
+Communication with the back end REST service happens (only!) through functions in the `ComponentRegistryClient` object, which as a rule only get called from action functions (defined in the various objects in the `scripts/app/actions` directory) that dispatch events listened to by the stores.
 
 ## Representation of component specifications
 
